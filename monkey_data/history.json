@@ -6063,6 +6063,22 @@
         "special": "shadow"
       },
       "story": "Your monkey evolved! Changes: face_expression: surprised \u2192 laughing"
+    },
+    {
+      "timestamp": "2026-12-06T06:22:43.171625",
+      "dna_hash": "e35f433baaab9f92",
+      "generation": 2,
+      "mutation_count": 205,
+      "rarity_score": 28.333333333333332,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "laughing",
+        "accessory": "monocle",
+        "pattern": "diamonds",
+        "background": "underwater",
+        "special": "shadow"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
