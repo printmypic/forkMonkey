@@ -6127,6 +6127,22 @@
         "special": "shadow"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-10T13:32:52.361552",
+      "dna_hash": "34189994a9e89bea",
+      "generation": 2,
+      "mutation_count": 208,
+      "rarity_score": 28.333333333333332,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "laughing",
+        "accessory": "crown",
+        "pattern": "hearts",
+        "background": "space",
+        "special": "shadow"
+      },
+      "story": "Your monkey evolved! Changes: pattern: diamonds \u2192 hearts"
     }
   ]
 }
