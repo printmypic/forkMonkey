@@ -80,11 +80,11 @@
         </g>
 <ellipse cx="200" cy="265" rx="28" ry="18" fill="#8B0000"/>
 <ellipse cx="200" cy="272" rx="18" ry="7" fill="#FF6B6B"/>
-<ellipse cx="200" cy="50" rx="55" ry="12" fill="none" stroke="#FFD700" stroke-width="6" opacity="0.85" filter="url(#glow)"/>
-<circle cx="100" cy="100" r="3" fill="#FFD700" opacity="0.6"/><circle cx="176" cy="184" r="3" fill="#FFD700" opacity="0.6"/><circle cx="252" cy="268" r="3" fill="#FFD700" opacity="0.6"/><circle cx="128" cy="152" r="3" fill="#FFD700" opacity="0.6"/><circle cx="204" cy="236" r="3" fill="#FFD700" opacity="0.6"/><circle cx="280" cy="120" r="3" fill="#FFD700" opacity="0.6"/><circle cx="156" cy="204" r="3" fill="#FFD700" opacity="0.6"/><circle cx="232" cy="288" r="3" fill="#FFD700" opacity="0.6"/><circle cx="108" cy="172" r="3" fill="#FFD700" opacity="0.6"/><circle cx="184" cy="256" r="3" fill="#FFD700" opacity="0.6"/><circle cx="260" cy="140" r="3" fill="#FFD700" opacity="0.6"/><circle cx="136" cy="224" r="3" fill="#FFD700" opacity="0.6"/>
+<rect x="150" y="260" width="20" height="50" rx="5" fill="#555"/><rect x="230" y="260" width="20" height="50" rx="5" fill="#555"/><ellipse cx="160" cy="320" rx="8" ry="15" fill="#FF4500" opacity="0.8"/><ellipse cx="240" cy="320" rx="8" ry="15" fill="#FF4500" opacity="0.8"/>
+<circle cx="100" cy="100" r="3" fill="#FFD700" opacity="0.6"/><circle cx="133" cy="297" r="3" fill="#FFD700" opacity="0.6"/><circle cx="166" cy="294" r="3" fill="#FFD700" opacity="0.6"/><circle cx="199" cy="291" r="3" fill="#FFD700" opacity="0.6"/><circle cx="232" cy="288" r="3" fill="#FFD700" opacity="0.6"/><circle cx="265" cy="285" r="3" fill="#FFD700" opacity="0.6"/><circle cx="298" cy="282" r="3" fill="#FFD700" opacity="0.6"/><circle cx="131" cy="279" r="3" fill="#FFD700" opacity="0.6"/><circle cx="164" cy="276" r="3" fill="#FFD700" opacity="0.6"/><circle cx="197" cy="273" r="3" fill="#FFD700" opacity="0.6"/><circle cx="230" cy="270" r="3" fill="#FFD700" opacity="0.6"/><circle cx="263" cy="267" r="3" fill="#FFD700" opacity="0.6"/>
 <g transform="translate(325, 15)">
-            <rect width="65" height="22" rx="4" fill="#A0A0A0" opacity="0.9"/>
-            <text x="32" y="15" font-size="8" fill="#FFF" text-anchor="middle" font-family="sans-serif" font-weight="bold">COMMON</text>
+            <rect width="65" height="22" rx="4" fill="#4ECDC4" opacity="0.9"/>
+            <text x="32" y="15" font-size="8" fill="#FFF" text-anchor="middle" font-family="sans-serif" font-weight="bold">UNCOMMON</text>
         </g>
         <g transform="translate(10, 15)">
             <rect width="45" height="22" rx="4" fill="#333" opacity="0.8"/>
