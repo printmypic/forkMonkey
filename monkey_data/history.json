@@ -6319,6 +6319,22 @@
         "special": "particles"
       },
       "story": "Your monkey evolved! Changes: accessory: halo \u2192 jetpack"
+    },
+    {
+      "timestamp": "2026-12-22T05:53:44.217497",
+      "dna_hash": "c3cf6ffd5ea5a785",
+      "generation": 2,
+      "mutation_count": 214,
+      "rarity_score": 46.666666666666664,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "laughing",
+        "accessory": "jetpack",
+        "pattern": "swirls",
+        "background": "aurora",
+        "special": "particles"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
