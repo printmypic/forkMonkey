@@ -6351,6 +6351,22 @@
         "special": "particles"
       },
       "story": "Your monkey evolved! Changes: body_color: gray \u2192 beige"
+    },
+    {
+      "timestamp": "2026-12-24T05:17:30.877584",
+      "dna_hash": "7da0ea57780c7eae",
+      "generation": 2,
+      "mutation_count": 215,
+      "rarity_score": 46.666666666666664,
+      "traits": {
+        "body_color": "beige",
+        "face_expression": "laughing",
+        "accessory": "jetpack",
+        "pattern": "swirls",
+        "background": "aurora",
+        "special": "particles"
+      },
+      "story": "Your monkey rested today. No visible changes."
     }
   ]
 }
