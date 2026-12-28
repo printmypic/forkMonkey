@@ -6415,6 +6415,22 @@
         "special": "particles"
       },
       "story": "Your monkey rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-28T05:14:30.847689",
+      "dna_hash": "94d532038825e73a",
+      "generation": 2,
+      "mutation_count": 218,
+      "rarity_score": 46.666666666666664,
+      "traits": {
+        "body_color": "gray",
+        "face_expression": "laughing",
+        "accessory": "jetpack",
+        "pattern": "diamonds",
+        "background": "aurora",
+        "special": "particles"
+      },
+      "story": "Your monkey evolved! Changes: pattern: stars \u2192 diamonds"
     }
   ]
 }
